@@ -14,7 +14,7 @@ I am **Nephelim** from France.
 
 Since 2012, Digital SEO data and crawl Expert.
 
-## My Skills
+## SKILLS
 
 | AI    | EXPERTISE |
 | ----- | --------- |
@@ -32,7 +32,7 @@ Since 2012, Digital SEO data and crawl Expert.
 |   BACK-END | `NODE` `DENO` `BUN`              |
 |  LOW LEVEL | `C` `ZIG`                        |
 
-## My Certification
+## CERTIFICATION
 
 |     LEVEL | HARD SKILL                  | SCHOOL                                            |
 | --------: | --------------------------- | ------------------------------------------------- |
@@ -42,7 +42,7 @@ Since 2012, Digital SEO data and crawl Expert.
 |      SPEC | Crowdfunding Expert Ulule   | [ULULE](https://fr.ulule.com/users/illuminateam/) |
 |      SPEC | SEO Expert (Crawling)       | [DENTSU](https://www.dentsu.com/)                 |
 
-## My social network
+## FOMO NETWORK
 
 |        NETWORK | URL                                                                  |
 | -------------: | :------------------------------------------------------------------- |
@@ -53,4 +53,4 @@ Since 2012, Digital SEO data and crawl Expert.
 |      `YOUTUBE` | [Youcodeuse](https://www.youtube.com/@youcodeuse?sub_confirmation=1) |
 |       `X-COM ` | [Youcodeuse](https://twitter.com/youcodeuse)                         |
 
-![Cover](https://github.com/nephcode/nephcode/blob/master/.github/images/githubReadmeSkills.png)
+![Cover](https://github.com/nephcode/nephcode/blob/master/.github/images/githubReadmeFooter.png)
