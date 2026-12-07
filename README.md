@@ -4,7 +4,7 @@
 
 The build in public is alive here [BuildInPublic](https://github.com/users/nephcode/projects/8)
 
-## ABOUT ME
+## ![ABOUT ME](https://github.com/nephcode/nephcode/blob/main/.github/images/readmeSectionAbout.png)
 
 _Long Story Short_  
 I am **Nephelim** from France.
@@ -14,25 +14,19 @@ I am **Nephelim** from France.
 
 Since 2012, Digital SEO data and crawl Expert.
 
-## SKILLS
+## ![SKILLS](https://github.com/nephcode/nephcode/blob/main/.github/images/readmeSectionSkills.png)
 
-| AI    | EXPERTISE |
-| ----- | --------- |
-| RAG   | -         |
-| AGENT | -         |
+| HARD SKILL | EXPERTISE                                                            |
+| ---------: | -------------------------------------------------------------------- |
+|         AI | `AGENT` `RAG` `HTTP 402`                                             |
+| BLOCKCHAIN | `SOLIDITY` `EVM` `HARDHAT` `FOUNDRY`                                 |
+|   CONTRACT |                                                                      |
+|   FRONTEND | `REACT 19.x` `REMIX 3.x` `REACT ROUTER 8.x` `PURE SASS` `VANILLA JS` |
+|    BACKEND | `NEST` `ELYSIA` `BUN` `DENO`                                         |
+|     ADD-ON | `REDUX` `DRIZZLE` `ZOD`                                              |
+|  LOW LEVEL | `C` `ZIG`                                                            |
 
-| HARD SKILL | LEVEL                            |
-| ---------: | -------------------------------- |
-|   FRONTEND | `REACT` `PURE SASS` `VANILLA JS` |
-| BLOCKCHAIN | `SOLIDITY` `EVM`                 |
-|   CONTRACT | `HARDHAT` `FOUNDRY`              |
-|  FRAMEWORK | `REACT 19.x` `REMIX 3.x`         |
-|        API | `NEST`                           |
-|     ADD-ON | `REDUX` `DRIZZLE` `ZOD` `ELYSIA  |
-|   BACK-END | `NODE` `DENO` `BUN`              |
-|  LOW LEVEL | `C` `ZIG`                        |
-
-## CERTIFICATION
+## ![CERTIFICATION!](https://github.com/nephcode/nephcode/blob/main/.github/images/readmeSectionCertification.png)
 
 |     LEVEL | HARD SKILL                  | SCHOOL                                            |
 | --------: | --------------------------- | ------------------------------------------------- |
@@ -42,7 +36,7 @@ Since 2012, Digital SEO data and crawl Expert.
 |      SPEC | Crowdfunding Expert Ulule   | [ULULE](https://fr.ulule.com/users/illuminateam/) |
 |      SPEC | SEO Expert (Crawling)       | [DENTSU](https://www.dentsu.com/)                 |
 
-## FOMO NETWORK
+## ![FOMO NETWORK](https://github.com/nephcode/nephcode/blob/main/.github/images/readmeSectionNetwork.png)
 
 |        NETWORK | URL                                                                  |
 | -------------: | :------------------------------------------------------------------- |
