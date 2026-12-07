@@ -6,25 +6,33 @@ The build in public is alive here [BuildInPublic](https://github.com/users/nephc
 
 ## ![ABOUT ME](https://github.com/nephcode/nephcode/blob/main/.github/images/readmeSectionAbout.png)
 
-_Long Story Short_  
-I am **Nephelim** from France.
+_Long Story Short_
 
-- I am Fullstack Builder & Advisor.
-- Tech Conference Architect
+**Technology Strategist | Technical Leadership & Executive Advisory**
 
-Since 2012, Digital SEO data and crawl Expert.
+Since 2012, I have been working at the intersection of technology, business strategy, and digital transformation, with extensive experience in complex, high-traffic digital platforms and large-scale e-commerce environments.
+
+I work closely with CEOs, CTOs, executive committees, and cross-functional teams, translating complex technical challenges into actionable strategies and sustainable business value.
+
+My expertise spans technical SEO, data intelligence, log analysis, crawl simulation, web architecture, and UX/UI transformation.
+
+Combining hands-on engineering capabilities with strategic vision, my current focus extends to AI Engineering, Blockchain, and Systems Architecture.
+
+Beyond technology consulting, I also design and architect technology conferences.
 
 ## ![SKILLS](https://github.com/nephcode/nephcode/blob/main/.github/images/readmeSectionSkills.png)
 
-| HARD SKILL | EXPERTISE                                                            |
-| ---------: | -------------------------------------------------------------------- |
-|         AI | `AGENT` `RAG` `HTTP 402`                                             |
-| BLOCKCHAIN | `SOLIDITY` `EVM` `HARDHAT` `FOUNDRY`                                 |
-|   CONTRACT |                                                                      |
-|   FRONTEND | `REACT 19.x` `REMIX 3.x` `REACT ROUTER 8.x` `PURE SASS` `VANILLA JS` |
-|    BACKEND | `NEST` `ELYSIA` `BUN` `DENO`                                         |
-|     ADD-ON | `REDUX` `DRIZZLE` `ZOD`                                              |
-|  LOW LEVEL | `C` `ZIG`                                                            |
+|              DOMAIN | TECHNOLOGIES & EXPERTISE                                  |
+| ------------------: | --------------------------------------------------------- |
+|      AI ENGINEERING | `AGENT AI` `RAG` `MCP` `LLM INFERENCE` `FUNCTION CALLING` |
+|        DATA SCIENCE | `NUMPY` `DATA ANALYSIS` `STATISTICS`                      |
+|          BLOCKCHAIN | `EVM` `HARDHAT` `FOUNDRY` `x402`                          |
+|     CONTRACT & DEFI | `ERC-20` `ERC-721` `ERC-1155` `ERC-4626` `AAM`            |
+|            FRONTEND | `REACT` `REMIX` `REACT ROUTER` `REDUX`                    |
+|             BACKEND | `NEST JS` `ELYSIA JS` `BUN` `DENO` `DRIZZLE` `ZOD`        |
+|           LANGUAGES | `TYPESCRIPT` `PYTHON` `SOLIDITY`                          |
+| SYSTEMS ENGINEERING | `C` `ZIG` `ALGORITHMS` `CONCURRENCY`                      |
+|      INFRASTRUCTURE | `LINUX` `DOCKER` `TCP/IP` `VIRTUALIZATION`                |
 
 ## ![CERTIFICATION!](https://github.com/nephcode/nephcode/blob/main/.github/images/readmeSectionCertification.png)
 
