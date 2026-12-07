@@ -1,4 +1,4 @@
-![Cover](https://github.com/nephcode/nephcode/blob/master/.github/images/githubReadmeHeader.png)
+![Cover](https://github.com/nephcode/nephcode/blob/main/.github/images/githubReadmeHeader.png)
 
 # NEPHELIM COHEN
 
@@ -53,4 +53,4 @@ Since 2012, Digital SEO data and crawl Expert.
 |      `YOUTUBE` | [Youcodeuse](https://www.youtube.com/@youcodeuse?sub_confirmation=1) |
 |       `X-COM ` | [Youcodeuse](https://twitter.com/youcodeuse)                         |
 
-![Cover](https://github.com/nephcode/nephcode/blob/master/.github/images/githubReadmeFooter.png)
+![Cover](https://github.com/nephcode/nephcode/blob/main/.github/images/githubReadmeFooter.png)
