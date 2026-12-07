@@ -1,8 +1,24 @@
 ![Cover](https://github.com/nephcode/nephcode/blob/main/.github/images/githubReadmeHeader.png)
 
-# ![NEPHELIM COHEN](https://github.com/nephcode/nephcode/blob/main/.github/images/ReadmeSectionTitle.png)
+# ![NEPHELIM COHEN](https://github.com/nephcode/nephcode/blob/main/.github/images/readmeSectionTitle.png)
 
-The build in public is alive here [BuildInPublic](https://github.com/users/nephcode/projects/8)
+<p align="center">
+  <strong>DRAFT. CRAFT. GRAFT.</strong>
+</p>
+
+<p align="center">
+  <i>From strategic vision to technical execution.</i>
+</p>
+
+<p align="center">
+  <a href="https://github.com/users/nephcode/projects/8">
+    <img
+      src="https://img.shields.io/badge/BUILD_IN_PUBLIC-238636?style=for-the-badge&logo=github&logoColor=white"
+      alt="Build in Public"
+      height="42"
+    />
+  </a>
+</p>
 
 ## ![ABOUT ME](https://github.com/nephcode/nephcode/blob/main/.github/images/readmeSectionAbout.png)
 
