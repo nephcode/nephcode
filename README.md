@@ -1,6 +1,6 @@
 ![Cover](https://github.com/nephcode/nephcode/blob/main/.github/images/githubReadmeHeader.png)
 
-# NEPHELIM COHEN
+# ![NEPHELIM COHEN](https://github.com/nephcode/nephcode/blob/main/.github/images/ReadmeSectionTitle.png)
 
 The build in public is alive here [BuildInPublic](https://github.com/users/nephcode/projects/8)
 
