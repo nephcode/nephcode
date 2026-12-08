@@ -15,7 +15,7 @@
     <img
       src="https://github.com/nephcode/nephcode/blob/main/.github/images/build.svg"
       alt="Build in Public"
-      height="42"
+      height="70"
     />
   </a>
 </p>
