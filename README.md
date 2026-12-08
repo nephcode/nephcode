@@ -13,7 +13,7 @@
 <p align="center">
   <a href="https://github.com/users/nephcode/projects/8">
     <img
-      src="https://img.shields.io/badge/BUILD_IN_PUBLIC-238636?style=for-the-badge&logo=github&logoColor=white"
+      src="https://github.com/nephcode/nephcode/blob/main/.github/images/build.svg"
       alt="Build in Public"
       height="42"
     />
